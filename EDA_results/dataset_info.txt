@@ -1,0 +1,4 @@
+Количество строк: 377185
+Количество столбцов: 18
+Названия столбцов:
+['status', 'private pool', 'propertyType', 'street', 'baths', 'homeFacts', 'fireplace', 'city', 'schools', 'sqft', 'zipcode', 'beds', 'state', 'stories', 'mls-id', 'PrivatePool', 'MlsId', 'target']

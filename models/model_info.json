@@ -1,0 +1,10 @@
+{
+    "model": "CatBoostRegressor",
+    "iterations": 1000,
+    "learning_rate": 0.05,
+    "depth": 6,
+    "random_state": 42,
+    "MAE": 311617.63,
+    "RMSE": 1428152.51,
+    "R2": 0.4452
+}

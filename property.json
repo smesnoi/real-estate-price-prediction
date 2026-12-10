@@ -1,0 +1,53 @@
+
+{
+  "status": "FOR_SALE",
+  "propertyType": "Single Family",
+  "state": "CA",
+  "beds": "5",
+  "baths": "3",
+  "sqft": "3000",
+  "stories": "2",
+  "fireplace": "Yes",
+  "homeFacts": {
+    "atAGlanceFacts": [
+      {
+        "factLabel": "Year built",
+        "factValue": "2015"
+      },
+      {
+        "factLabel": "Remodeled year",
+        "factValue": "2022"
+      },
+      {
+        "factLabel": "Lot size",
+        "factValue": "7500 sqft"
+      },
+      {
+        "factLabel": "Heating",
+        "factValue": "Forced air"
+      },
+      {
+        "factLabel": "Cooling",
+        "factValue": "Central"
+      },
+      {
+        "factLabel": "Parking",
+        "factValue": "2 spaces"
+      }
+    ]
+  },
+  "schools": [
+    {
+      "rating": ["8/10"],
+      "data": {
+        "Distance": ["1.2 mi"]
+      }
+    },
+    {
+      "rating": ["9/10"],
+      "data": {
+        "Distance": ["2.0 mi"]
+      }
+    }
+  ]
+}
